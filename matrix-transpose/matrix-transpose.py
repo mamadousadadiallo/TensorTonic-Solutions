@@ -10,4 +10,4 @@ def matrix_transpose(A: list) -> np.ndarray:
     for i in range(p):
         for j in range(n):
             A_T[i][j] = A[j][i]
-    return A_T
+    return np.asarray(A_T)
